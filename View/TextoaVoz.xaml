@@ -1,0 +1,4 @@
+<VerticalStackLayout Padding="20">
+    <Entry x:Name="inputText" Placeholder="Escribe el texto aquí..." />
+    <Button Text="Reproducir voz" Clicked="OnSpeakClicked" />
+</VerticalStackLayout>
