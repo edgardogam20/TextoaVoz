@@ -1,8 +1,7 @@
 using TextoVoz.Controller;
-using P.Controller;
-using ProyectoTextoVoz.Model;
+using TextoVoz.Model;
 
-namespace ProyectoTextoVoz.Vista
+namespace TextoVoz.Vista
 {
     public partial class TextoaVoz : ContentPage
     {
