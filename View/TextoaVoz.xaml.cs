@@ -1,5 +1,5 @@
-using ProyectoTextoVoz.Controller;
-using ProyectoTextoVoz.Controller;
+using TextoVoz.Controller;
+using P.Controller;
 using ProyectoTextoVoz.Model;
 
 namespace ProyectoTextoVoz.Vista
