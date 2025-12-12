@@ -5,20 +5,23 @@ namespace TextoaVoz.View
 {
     public partial class TextoVozPage : ContentPage
     {
-        private Controller.TextoVozController controller = new Controller.TextoVozController();
+        private TextoVozController controller = new TextoVozController();
 
         public TextoVozPage()
         {
-            InitializeComponent(); // ahora sí existe
+            InitializeComponent();
         }
 
         private async void OnSpeakClicked(object sender, EventArgs e)
         {
-            var model = new Model.TextoVozModel
+            var idiomaSeleccionado = languagePicker.SelectedItem?.ToString() ?? "es";
+
+            var model = new TextoVozModel
             {
                 Texto = inputText.Text,
                 Volumen = 1.0f,
-                Pitch = 1.0f
+                Pitch = 1.0f,
+                Idioma = idiomaSeleccionado
             };
 
             await controller.ReproducirTexto(model);

@@ -11,5 +11,6 @@ namespace TextoaVoz.Model
         public string Texto { get; set; }
         public float Volumen { get; set; } = 1.0f;
         public float Pitch { get; set; } = 1.0f;
+        public string Idioma { get; set; } = "es"; // idioma por defecto
     }
 }
