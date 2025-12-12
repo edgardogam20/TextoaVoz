@@ -1,20 +1,20 @@
-using TextoVoz.Controller;
-using TextoVoz.Model;
+using TextoaVoz.Controller;
+using TextoaVoz.Model;
 
-namespace TextoVoz.Vista
+namespace TextoaVoz.View
 {
-    public partial class TextoaVoz : ContentPage
+    public partial class TextoVozPage : ContentPage
     {
-        private TextoVozController controller = new TextoVozController();
+        private Controller.TextoVozController controller = new Controller.TextoVozController();
 
-        public TextoaVoz()
+        public TextoVozPage()
         {
-            InitializeComponent();
+            InitializeComponent(); // ahora sí existe
         }
 
         private async void OnSpeakClicked(object sender, EventArgs e)
         {
-            var model = new TextoVozModel
+            var model = new Model.TextoVozModel
             {
                 Texto = inputText.Text,
                 Volumen = 1.0f,

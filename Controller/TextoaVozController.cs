@@ -4,9 +4,9 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using Microsoft.Maui.Media;
-using TextoVoz.Model;
+using TextoaVoz.Model;
 
-namespace TextoVoz.Controller
+namespace TextoaVoz.Controller
 {
     public class TextoVozController
     {

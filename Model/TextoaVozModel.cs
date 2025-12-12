@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace ProyectoTextoVoz.Model
+namespace TextoaVoz.Model
 {
     public class TextoVozModel
     {
